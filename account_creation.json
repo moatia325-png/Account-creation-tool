@@ -1,0 +1,7 @@
+{
+  "status": "online",
+  "lock_message": "DATABASE UPLINK SEVERED. INJECTING DATA...",
+  "male": ["John", "Robert", "William"],
+  "female": ["Mary", "Patricia", "Jennifer"],
+  "last": ["Smith", "Johnson", "Williams"]
+}
